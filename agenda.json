@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-03T16:49:31.750Z",
+ "atualizadoEm": "2026-12-03T16:49:57.008Z",
  "config": {
   "haMorador": false,
   "contato": "",
@@ -417,8 +417,8 @@
    "data": "2027-01-14",
    "unidade": "601",
    "tipo": "marcenaria",
-   "inicio": "07:30",
-   "fim": "09:30",
+   "inicio": "08:00",
+   "fim": "17:30",
    "empresa": "Entrega de Materiais",
    "obs": "",
    "status": "agendada",
